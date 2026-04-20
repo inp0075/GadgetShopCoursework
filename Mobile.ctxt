@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=Mobile
+comment1.params=model\ price\ weight\ size\ creditMinutes
+comment1.target=Mobile(java.lang.String,\ double,\ int,\ java.lang.String,\ int)
+comment2.params=
+comment2.target=int\ getCreditMinutes()
+comment3.params=minutes
+comment3.target=void\ addCredit(int)
+comment4.params=phoneNumber\ callDurationMinutes
+comment4.target=java.lang.String\ makeCall(java.lang.String,\ int)
+comment5.params=
+comment5.target=java.lang.String\ toString()
+comment6.params=
+comment6.target=void\ display()
+numComments=7
